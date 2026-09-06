@@ -7,6 +7,7 @@ import Home from './pages/home';
 import Profile from './pages/profile';
 import Contact from './pages/contact';
 import Products from './pages/products';
+import ErrorPage from './errorPage.js';
 
 function App() {
 
@@ -18,21 +19,25 @@ function App() {
         {
           index: true,
           element:<Home />,
-          // errorElement: <ErrorPage />,
+          errorElement: <ErrorPage />,
         },
         {
           path:'/profile',
           element:<Profile/>,
+          errorElement: <ErrorPage />,
         },
         {
           path:'/contact',
           element:<Contact/>,
+          errorElement: <ErrorPage />,
         },
         {
           path:'/products',
           element:<Products/>,
+          errorElement: <ErrorPage />,
         }
-      ]
+      ],
+      errorElement: <ErrorPage />,
     }
   ]);
   return (
